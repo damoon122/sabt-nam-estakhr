@@ -1,5 +1,5 @@
 # sabt-nam-estakhr
-نسخه نمایشی سایت ثبت‌نام استخر، سازگار با GitHub Pages.
+نسخه نمایشی سایت ثبت‌نام سینما، سازگار با GitHub Pages.
 
 ## انتشار
 1. در مخزن GitHub به Settings بروید.
